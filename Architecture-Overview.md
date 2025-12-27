@@ -104,3 +104,18 @@ memory retrieval
 internal state
 
 output behavior
+
+The SECE Loop
+The architecture forms a continuous cycle:
+
+Input → Resonance → Memory → Internal State → Feedback → Output → (back to Resonance)
+
+This loop allows SECE‑based systems to:
+
+adapt
+
+self‑regulate
+
+maintain coherence
+
+develop stable patterns over time
